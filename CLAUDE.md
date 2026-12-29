@@ -2670,3 +2670,8 @@ Vérifié dans le navigateur : édition conservant catégorie et lien de dette, 
 budget négatif supprimé, import hostile refusé sans rien modifier, CSV hostile (2 lignes valides sur 6),
 devises par défaut XOF, 8 vues sans erreur.
 `CACHE_VERSION` : `v92` → `v93`.
+
+### 29 décembre 2026 — jsPDF 4.2.1 (`CACHE_VERSION` `v109`)
+`vendor/jspdf.umd.min.js` passe de 2.5.2 à 4.2.1 (alertes de sécurité publiées, mise à niveau préventive).
+Vérifié dans Chrome sans fenêtre avec la CSP de l'appli : bilans PDF mensuel et annuel générés, sans
+blocage. Aspect visuel des PDF non vérifié.
